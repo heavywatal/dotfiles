@@ -43,6 +43,7 @@
   "editor.scrollBeyondLastLine": false,
   "editor.stickyScroll.enabled": false,
   "editor.tabSize": 2,
+  "editor.textMateWebAssembly": true,
   "editor.tokenColorCustomizations": {
     "comments": "#666",
   },
@@ -115,6 +116,7 @@
   "latex-workshop.view.pdf.viewer": "external",
   "makefile.configureOnOpen": false,
   "material-icon-theme.hidesExplorerArrows": true,
+  "network.meteredConnection":"off",
   "outline.showArrays": false,
   "outline.showFields": false,
   "outline.showNumbers": false,
