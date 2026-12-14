@@ -5,6 +5,7 @@ theme = dark:selenized-black,light:selenized-white
 adjust-cursor-thickness = 3
 working-directory = home
 window-inherit-working-directory = false
+tab-inherit-working-directory = false
 window-height = 85
 window-width = 145
 quick-terminal-size = 50%
