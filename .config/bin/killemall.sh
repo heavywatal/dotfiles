@@ -1,5 +1,12 @@
 #!/bin/sh
 set -x
+
+uid=$(id -u)
+launchctl disable gui/"$uid"/com.apple.mediaanalysisd
+for pid in $(pgrep mediaanalysisd); do
+  kill -STOP "$pid"
+done
+
 ls -l ~/Library/Launch* /Library/Launch*
 
 rm -f ~/Library/LaunchAgents/com.google.*
@@ -21,8 +28,8 @@ if [ -e "/Applications/Amazon Music.app" ]; then
   rm -f ~/Library/LaunchAgents/com.amazon.music.*
   rm -f "/Applications/Amazon Music.app/Contents/MacOS/Amazon Music Helper"
   killall "Amazon Music Helper"
-  launchctl kill SIGKILL gui/501/com.amazon.music
-  launchctl bootout gui/501/com.amazon.music
+  launchctl kill SIGKILL gui/"$uid"/com.amazon.music
+  launchctl bootout gui/"$uid"/com.amazon.music
 fi
 
 chmod 0000 /Applications/Dropbox.app/Contents/Resources/DropboxHelperInstaller.tgz
