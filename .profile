@@ -40,7 +40,7 @@ PERL5LIBLOCAL="${HOME}/local/lib/perl5"
 export PERL_CPANM_OPT="--local-lib=${PERL5LIBLOCAL}"
 export PERL5LIB="${PERL5LIBLOCAL}/lib/perl5"
 
-UV_PYTHON=3.14
+UV_PYTHON=3.15
 export WORKON_HOME="${HOME}/.virtualenvs"
 if [ -d "${VIRTUAL_ENV:=${WORKON_HOME}/${UV_PYTHON}}" ]; then
   export VIRTUAL_ENV
